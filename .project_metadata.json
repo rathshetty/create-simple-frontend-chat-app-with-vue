@@ -1,0 +1,16 @@
+{
+  "files": [
+    "package.json",
+    "src/main.js",
+    "src/App.vue",
+    "src/components/ChatWindow.vue",
+    "public/index.html",
+    "README.md"
+  ],
+  "entry_point": "package.json",
+  "dependencies": [
+    "package.json"
+  ],
+  "created_at": "2025-09-08T08:07:27.695367",
+  "updated_at": "2025-09-08T08:07:27.695376"
+}
